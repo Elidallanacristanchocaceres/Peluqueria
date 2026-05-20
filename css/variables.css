@@ -1,0 +1,40 @@
+:root {
+  /* Paleta principal */
+  --rosa:          #e91e8c;
+  --rosa-claro:    #fce4f3;
+  --rosa-oscuro:   #c2185b;
+  --dorado:        #d4a843;
+  --dorado-claro:  #fdf6e3;
+
+  /* Fondos */
+  --bg:            #fdf8fb;
+  --bg2:           #ffffff;
+
+  /* Sidebar */
+  --sidebar-bg:    #1a0a12;
+  --sidebar-hover: #2d1020;
+
+  /* Texto */
+  --texto:         #1a0a12;
+  --texto2:        #6b4a5e;
+
+  /* Bordes y sombras */
+  --borde:         #f0d6e8;
+  --shadow:        0 2px 16px rgba(233,30,140,0.08);
+
+  /* Semánticos */
+  --verde:         #2e7d32;
+  --verde-claro:   #e8f5e9;
+  --rojo:          #c62828;
+  --rojo-claro:    #ffebee;
+  --azul:          #1565c0;
+  --azul-claro:    #e3f2fd;
+  --naranja:       #e65100;
+  --naranja-claro: #fff3e0;
+  --morado:        #6a1b9a;
+  --morado-claro:  #f3e5f5;
+
+  /* Geometría */
+  --radius:        14px;
+  --radius-sm:     8px;
+}
